@@ -1,0 +1,26 @@
+name: Jest Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        working-directory: jest
+        run: npm install
+
+      - name: Run Jest tests
+        working-directory: jest
+        run: npm test
