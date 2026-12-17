@@ -4,8 +4,9 @@
   "description": "jest test",
   "main": "app.js",
   "scripts": {
-    "test": "jest"
-  },
+  "test": "jest",
+  "coverage": "jest --collectCoverage"
+},
   "keywords": [
     "jest",
     "test",
