@@ -1,0 +1,4 @@
+playwright/user.js
+playwright/node_modules/
+playwright/test-results/
+playwright/playwright-report/
