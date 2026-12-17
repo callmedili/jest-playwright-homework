@@ -23,4 +23,4 @@ jobs:
 
       - name: Run Jest tests
         working-directory: jest
-        run: npm test
+        run: npm run coverage
